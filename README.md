@@ -1,4 +1,4 @@
-# expense-mysql-v1
+## expense-mysql-v1
 
 Schema and migrations for the Expense app (MySQL 8). Plain SQL plus one shell
 script, so the MySQL VM needs **no Node.js**: only `bash` and the `mysql` client.
